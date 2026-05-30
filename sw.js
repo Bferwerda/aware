@@ -9,6 +9,7 @@ const SHELL_ASSETS = [
   "styles.css",
   "app.js",
   "manifest.webmanifest",
+  "wordmark.png",
   "icons/icon-192.png",
   "icons/icon-512.png",
   "icons/icon-maskable-512.png",

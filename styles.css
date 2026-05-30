@@ -162,6 +162,11 @@ body {
   color: var(--ink);
   margin-top: 4px;
 }
+.welcome__brand.wordmark {
+  width: 220px;
+  height: auto;
+  margin: 8px auto 0;
+}
 .welcome__body {
   font-family: var(--body);
   font-size: 16px;
@@ -191,6 +196,12 @@ body {
 .journey__brand {
   font-family: var(--display);
   color: #5f4534;
+}
+.journey__brand.wordmark {
+  display: inline-block;
+  vertical-align: middle;
+  height: 0.85em;
+  width: auto;
 }
 
 .journey__scroll {
