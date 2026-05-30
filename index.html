@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+  <title>aware</title>
+  <meta name="description" content="A guided journey through breast cancer risk factors and warning signs." />
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#fff4f2" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="aware" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="icon" href="icons/favicon.png" />
+
+  <!-- Fonts: GFS Didot (display) + Nunito Sans (Avenir substitute). Cached offline by the service worker. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Nunito+Sans:ital,opsz,wght@0,6..12,300..800;1,6..12,300..800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <!-- Decorative gradient blobs recreating the Figma background -->
+    <div class="bg" aria-hidden="true">
+      <span class="blob blob--1"></span>
+      <span class="blob blob--2"></span>
+      <span class="blob blob--3"></span>
+      <span class="blob blob--4"></span>
+      <span class="blob blob--5"></span>
+    </div>
+
+    <!-- Screen viewport -->
+    <main class="screens" id="screens">
+
+      <!-- ===================== WELCOME ===================== -->
+      <section class="screen screen--welcome is-active" data-screen="welcome" data-node="683:503">
+        <div class="screen__inner welcome">
+          <h1 class="welcome__title">
+            <span class="welcome__pre">Welcome to</span>
+            <!-- PLACEHOLDER: replace this span with the real "aware" wordmark <img> later -->
+            <span class="welcome__brand wordmark-ph">aware</span>
+          </h1>
+          <p class="welcome__body">
+            Breast cancer is the most common cancer among women worldwide. Understanding risk
+            factors, early signs, and screening can make a significant difference.
+          </p>
+          <p class="welcome__body">
+            This journey will guide you through risk factors and warning signs.
+          </p>
+          <button class="btn btn--pill" data-nav="next" type="button">Start Your Journey</button>
+        </div>
+      </section>
+
+      <!-- ===================== JOURNEY MAP ===================== -->
+      <section class="screen screen--journey" data-screen="journey" data-node="760:321">
+        <div class="journey">
+          <h1 class="journey__title">
+            <span>Your </span><span class="journey__brand wordmark-ph">aware</span><br />Journey
+          </h1>
+          <div class="journey__scroll" id="journeyScroll">
+            <div class="journey__canvas" id="journeyCanvas">
+              <svg class="journey__path" id="journeyPath" viewBox="0 0 1760 470" aria-hidden="true"></svg>
+              <!-- circle nodes injected by app.js -->
+            </div>
+          </div>
+          <p class="journey__hint">Scroll to the side to see the whole journey. Click on any circle to learn more.</p>
+        </div>
+      </section>
+
+      <!-- ===================== PROLOGUE ===================== -->
+      <section class="screen screen--detail" data-screen="prologue" data-node="1039:219" data-navbar="home next">
+        <div class="detail__scroll">
+          <div class="stepper" data-step="0" aria-hidden="true"></div>
+          <h1 class="detail__title">Prologue</h1>
+
+          <p class="detail__body">
+            Breast cancer is a disease in which abnormal cells in the breast begin to grow out of
+            control forming a tumour.
+          </p>
+
+          <!-- PLACEHOLDER: replace this with the real illustration <img> later -->
+          <div class="illu-ph" role="img" aria-label="Illustration placeholder">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>illustration</span>
+          </div>
+
+          <p class="detail__body">
+            The risk of developing breast cancer increases with age until 60 years old, and after
+            that the risk stops increasing.
+          </p>
+          <p class="detail__body">
+            In Sweden, 258 out of 8&nbsp;888 women under the age of 40 were diagnosed with breast
+            cancer in 2024.
+          </p>
+          <p class="detail__body">
+            The risk of being diagnosed with breast cancer before the age of 40 is low, but still
+            exists. The disease can occur in men too, but it is very rare. In Sweden in, 2024,
+            approximately 1% of the diagnosed patients were male.
+          </p>
+          <p class="detail__body">
+            <strong>Research shows that early detection can greatly improve survival rates.</strong>
+            Awareness is the first step to finding breast cancer. Being aware saves lives and this
+            app is meant to contribute to your awareness journey.
+            <strong>It is not meant to replace healthcare professionals or national information.</strong>
+          </p>
+        </div>
+      </section>
+
+      <!-- ===================== EARLY LIFE HORMONES ===================== -->
+      <section class="screen screen--detail" data-screen="early-life" data-node="459:262" data-navbar="prev home next">
+        <div class="detail__scroll">
+          <div class="stepper" data-step="1" aria-hidden="true"></div>
+          <p class="detail__tag">Risk Factor</p>
+          <h1 class="detail__title">Early Life Hormones</h1>
+
+          <div class="detail__split">
+            <div class="detail__col">
+              <p class="detail__body">
+                Starting menstruation at an early age is associated with a slightly increased risk
+                of breast cancer.
+              </p>
+              <p class="detail__body">
+                This is because the body is exposed to estrogen for a longer period of time over a
+                lifetime.
+              </p>
+            </div>
+            <!-- PLACEHOLDER: tampon illustration -->
+            <div class="illu-ph" role="img" aria-label="Illustration placeholder">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>illustration</span>
+            </div>
+          </div>
+
+          <div class="detail__split detail__split--rev">
+            <div class="detail__col">
+              <p class="detail__body">
+                This is a natural biological factor that <strong>cannot be changed</strong>, and
+                does not mean someone will develop breast cancer.
+              </p>
+            </div>
+            <!-- PLACEHOLDER: underwear illustration -->
+            <div class="illu-ph" role="img" aria-label="Illustration placeholder">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>illustration</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== ADULTHOOD HORMONES ===================== -->
+      <section class="screen screen--detail" data-screen="adulthood" data-node="460:288" data-navbar="prev home next">
+        <div class="detail__scroll">
+          <div class="stepper" data-step="2" aria-hidden="true"></div>
+          <p class="detail__tag">Risk Factor</p>
+          <h1 class="detail__title">Adulthood Hormones</h1>
+
+          <p class="detail__body">
+            The risk of developing breast cancer is affected by the <strong>menstrual cycle</strong>
+            and the estrogen hormone that the body produces. Pregnancy and breastfeeding affect the
+            hormone levels in the body. These changes can have a protective effect on breast tissue
+            over time.
+          </p>
+
+          <!-- PLACEHOLDER: reproductive-system illustration -->
+          <div class="illu-ph illu-ph--wide" role="img" aria-label="Illustration placeholder">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>illustration</span>
+          </div>
+
+          <p class="detail__body">
+            This is a biological risk factor that <strong>cannot be changed</strong> and many women
+            with this risk factor never develop breast cancer.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===================== HORMONAL REPLACEMENT THERAPY ===================== -->
+      <section class="screen screen--detail" data-screen="hrt" data-node="460:348" data-navbar="prev home next">
+        <div class="detail__scroll">
+          <div class="stepper" data-step="3" aria-hidden="true"></div>
+          <p class="detail__tag">Risk Factor</p>
+          <h1 class="detail__title">Hormonal Replacement Therapy</h1>
+
+          <p class="detail__body">
+            Hormone Replacement Therapy (HRT) is used to relieve symptoms during menopause by
+            replacing hormones such as estrogen, sometimes combined with progesterone.
+          </p>
+
+          <div class="detail__split detail__split--rev">
+            <div class="detail__col">
+              <p class="detail__body">
+                Using combined HRT for several years can increase the risk of developing breast
+                cancer.
+              </p>
+            </div>
+            <!-- PLACEHOLDER: HRT / pills illustration -->
+            <div class="illu-ph" role="img" aria-label="Illustration placeholder">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>illustration</span>
+            </div>
+          </div>
+
+          <p class="detail__body">
+            After using HRT for more than 5 years, the risk increase is <strong>relatively small,
+            it is an added risk, not a direct cause.</strong> Decisions about HRT should always be
+            discussed with a healthcare professional, who can help weigh the benefits and risks.
+          </p>
+          <p class="detail__body">
+            Using HRT should be symptom-based, temporary and regularly evaluated.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===================== ALCOHOL ===================== -->
+      <section class="screen screen--detail" data-screen="alcohol" data-node="460:277" data-navbar="prev home next">
+        <div class="detail__scroll">
+        <div class="stepper" data-step="4" aria-hidden="true"></div>
+          <p class="detail__tag">Risk Factor</p>
+          <h1 class="detail__title">Alcohol</h1>
+          <p class="detail__body">Alcohol consumption is linked to a higher risk not only of breast cancer, but cancer in general. Even small amounts may slightly increase risk, and the risk tends to increase with more regular or higher intake.</p>
+          <p class="detail__body">However, the risk of developing cancer because of alcohol is relatively small. One possible explanation is that alcohol can affect hormone levels and influence how cells grow. <strong>Reducing alcohol intake can lower this risk, and small changes can still be beneficial.</strong></p>
+          <div class="illu-ph illu-ph--wide" style="aspect-ratio:341/179;max-width:300px" role="img" aria-label="Illustration placeholder"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>illustration</span></div>
+        </div>
+      </section>
+
+      <!-- ===================== HEREDITARY ===================== -->
+      <section class="screen screen--detail" data-screen="hereditary" data-node="460:361" data-navbar="prev home next">
+        <div class="detail__scroll">
+        <div class="stepper" data-step="5" aria-hidden="true"></div>
+          <p class="detail__tag">Risk Factor</p>
+          <h1 class="detail__title">Hereditary</h1>
+          <div class="illu-ph illu-ph--wide" style="width:86%;max-width:330px;aspect-ratio:359/215" role="img" aria-label="Illustration placeholder"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>illustration</span></div>
+          <p class="detail__body">Family history of breast cancer is a known risk factor. About 5-10% of cases are linked to genetic factors such as mutations in the genes, which increase the chance of developing breast cancer. However, for the breast cancer to be hereditary, a person <strong>must carry the genetic mutation</strong> that can cause breast cancer.</p>
+          <p class="detail__body">Having only one close relative with breast cancer is not necessarily sufficient to be a risk factor. <strong>It depends on the age of the diagnosis, and the number of affected relatives.</strong> Having a close relative means a mother, sister, or daughter with the disease.</p>
+        </div>
+      </section>
+
+      <!-- ===================== LUMPS ===================== -->
+      <section class="screen screen--detail" data-screen="lumps" data-node="460:300" data-navbar="prev home next">
+        <div class="detail__scroll">
+        <div class="stepper" data-step="6" aria-hidden="true"></div>
+          <p class="detail__tag">Warning Sign</p>
+          <h1 class="detail__title">Lumps</h1>
+          <p class="detail__body">Breast cancer may show up as noticeable changes in the breast or nearby areas. These are some common symptoms:</p>
+          <div class="detail__split">
+            <div class="detail__col">
+              <ul class="detail__list">
+                <li>A <strong>new lump or thickening</strong> in the breast tissue or in the armpit</li>
+                <li><strong>Skin changes</strong>, such as dimpling, indentation, or texture changes</li>
+                <li><strong>Nipple changes</strong>, such as inversion (pulled-in)</li>
+                <li>Areas of the breast that feel <strong>unusually firm or swollen</strong></li>
+              </ul>
+            </div>
+            <div class="illu-ph" role="img" aria-label="Illustration placeholder"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>illustration</span></div>
+          </div>
+          <div class="detail__split detail__split--rev">
+            <div class="detail__col">
+              <p class="detail__body"><strong>Most lumps are not cancer,</strong> for example, hormonal changes, cysts, and benign fibroadenomas can cause palpable lumps or discomfort that are not cancerous.</p>
+            </div>
+            <div class="illu-ph" role="img" aria-label="Illustration placeholder"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>illustration</span></div>
+          </div>
+          <p class="detail__body">However, any persistent change should be examined by health care professionals because only a medical evaluation can rule out cancer.</p>
+          <p class="detail__body"><strong>This means that not all lumps are dangerous</strong>, but persistent or new lumps, especially if accompanied by other changes, should be medically evaluated rather than ignored.</p>
+        </div>
+      </section>
+
+      <!-- ===================== SIZE &AMP; SHAPE ===================== -->
+      <section class="screen screen--detail" data-screen="size-shape" data-node="460:316" data-navbar="prev home next">
+        <div class="detail__scroll">
+        <div class="stepper" data-step="7" aria-hidden="true"></div>
+          <p class="detail__tag">Warning Sign</p>
+          <h1 class="detail__title">Size &amp; Shape</h1>
+          <p class="detail__body">Changes in how your breast or nipple looks or feels can sometimes be a sign of breast cancer. This may include:</p>
+          <div class="detail__split">
+            <div class="detail__col">
+              <ul class="detail__list">
+                <li>A breast or nipple that <strong>changes in size</strong></li>
+                <li>A change in <strong>shape or contour</strong></li>
+                <li><strong>Skin pulling in</strong>, <strong>dimpling</strong>, or <strong>distortion</strong></li>
+              </ul>
+            </div>
+            <div class="illu-ph" role="img" aria-label="Illustration placeholder"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>illustration</span></div>
+          </div>
+          <p class="detail__body"><strong>Many breast changes are not caused by cancer.</strong> However, a new or persistent change that is unusual for you should be checked by a healthcare professional.</p>
+        </div>
+      </section>
+
+      <!-- ===================== NIPPLE DISCHARGE &AMP; RASHES ===================== -->
+      <section class="screen screen--detail" data-screen="nipple" data-node="460:332" data-navbar="prev home next">
+        <div class="detail__scroll">
+        <div class="stepper" data-step="8" aria-hidden="true"></div>
+          <p class="detail__tag">Warning Sign</p>
+          <h1 class="detail__title">Nipple Discharge &amp; Rashes</h1>
+          <div class="detail__split">
+            <div class="detail__col">
+              <p class="detail__body">Not all nipple discharge is caused by breast cancer. Many non-cancerous conditions can also cause changes in the breast or nipple.</p>
+            </div>
+            <div class="illu-ph" role="img" aria-label="Illustration placeholder"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>illustration</span></div>
+          </div>
+          <p class="detail__body">However, liquid coming <strong>from one nipple</strong> can sometimes be a sign of an abnormal change in the breast. If the discharge is <strong>bloody, clear,</strong> or occurs <strong>without squeezing</strong>, it can be a symptom that should be checked by a healthcare professional.</p>
+          <div class="detail__split detail__split--rev">
+            <div class="detail__col">
+              <p class="detail__body">A rash, <strong>persistent redness, unilateral eczema,</strong> or <strong>itching</strong> around the nipple may be a symptom worth paying attention to, especially if it appears without an obvious cause.</p>
+            </div>
+            <div class="illu-ph" role="img" aria-label="Illustration placeholder"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>illustration</span></div>
+          </div>
+          <p class="detail__body">Rashes and skin changes around the nipple are much more commonly due to benign conditions like dry skin, irritation, or eczema, but any persistent change that does not go away <strong>should be evaluated by a healthcare professional.</strong></p>
+        </div>
+      </section>
+
+      <!-- ===================== MAMMOGRAPHY ===================== -->
+      <section class="screen screen--detail" data-screen="mammography" data-node="460:375" data-navbar="prev home next">
+        <div class="detail__scroll">
+        <div class="stepper" data-step="9" aria-hidden="true"></div>
+          <p class="detail__tag">Detection</p>
+          <h1 class="detail__title">Mammography</h1>
+          <div class="detail__split detail__split--rev">
+            <div class="detail__col">
+              <p class="detail__body">An important part of screening is mammography, a medical imaging technique that uses X-rays to look at breast tissue. It is a key tool for both routine screening and diagnostic investigation when there are concerns or symptoms.</p>
+              <p class="detail__body">The purpose of screening mammography is to <strong>detect cancer before it has caused any symptoms</strong>, making early treatment more likely to be successful.</p>
+            </div>
+            <div class="illu-ph" role="img" aria-label="Illustration placeholder"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>illustration</span></div>
+          </div>
+          <p class="detail__body">In Sweden, women aged about 40-74 years are routinely invited to get mammograms every 18-24 months as part of a national screening programme, and the test is offered free of charge. About <strong>65%</strong> of breast cancers in this age group are detected through this screening programme.</p>
+          <div class="detail__split">
+            <div class="detail__col">
+              <p class="detail__body">The process involves positioning the breast between plates and taking X-ray images. While the mammogram involves radiation, <strong>the dose is very low</strong> and medical authorities emphasize that the benefits of detecting cancer early outweigh the small radiation exposure.</p>
+            </div>
+            <div class="illu-ph" role="img" aria-label="Illustration placeholder"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>illustration</span></div>
+          </div>
+          <div class="detail__split">
+            <div class="detail__col">
+              <p class="detail__body">Mammography itself is not considered harmful nor invasive. Screening aims to find cancers at a stage when treatment can be most effective, <strong>increasing the chances of cure.</strong></p>
+            </div>
+            <div class="illu-ph" role="img" aria-label="Illustration placeholder"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>illustration</span></div>
+          </div>
+          <p class="detail__body">Breast size does not prevent participation in mammography; people of <strong>all breast sizes</strong> can undergo the screening.</p>
+        </div>
+      </section>
+
+      <!-- ===================== SELF-EXAMINATION ===================== -->
+      <section class="screen screen--detail" data-screen="self-exam" data-node="683:521" data-navbar="prev home next">
+        <div class="detail__scroll">
+        <div class="stepper" data-step="10" aria-hidden="true"></div>
+          <p class="detail__tag">Detection</p>
+          <h1 class="detail__title">Self-examination</h1>
+          <p class="detail__body">Self-examination is <strong>essential</strong> for early detection. Performing a monthly breast self-exam helps you become familiar with how your breasts normally look and feel, making it easier to notice any changes that may need medical attention.</p>
+          <div class="detail__split detail__split--rev">
+            <div class="detail__col">
+              <p class="detail__body">Paying attention to any unusual changes can increase the likelihood of finding potential concerns sooner. If you notice <strong>anything new or unusual</strong>, seeking medical advice helps ensure that, if needed, treatment can begin early.</p>
+            </div>
+            <div class="illu-ph" role="img" aria-label="Illustration placeholder"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>illustration</span></div>
+          </div>
+          <p class="detail__body">However, the healthcare recommend that you wait <strong>one full menstrual cycle</strong> before seeking help. This is because the breasts change during the menstrual period and can feel different than they usually do.</p>
+          <div class="detail__split">
+            <div class="detail__col">
+              <p class="detail__body"><strong>Choose a consistent day each month</strong> to make the self-examination a habit. It can be during shower, in front of a mirror, or in any way that is comfortable.</p>
+            </div>
+            <div class="illu-ph" role="img" aria-label="Illustration placeholder"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>illustration</span></div>
+          </div>
+          <p class="detail__body" style="margin-bottom:6px"><strong>A simple reminder:</strong></p>
+          <p class="detail__body">You know your body best. Trust yourself. Know what your normal feels like. <strong>How do your breast feel when they are healthy?</strong></p>
+        </div>
+      </section>
+
+      <!-- ===================== EPILOGUE ===================== -->
+      <section class="screen screen--detail" data-screen="epilogue" data-node="1032:239" data-navbar="prev home">
+        <div class="detail__scroll">
+        <div class="stepper" data-step="11" aria-hidden="true"></div>
+          <h1 class="detail__title">Epilogue</h1>
+          <p class="detail__subtitle">Awareness matters at every stage of life</p>
+          <p class="detail__body"><strong>Early detection</strong> of breast cancer greatly improves the chances of successful treatment. When breast cancer is found while still localized in the breast, the survival rate is high, <strong>meaning most people live after diagnosis</strong> when the disease has not spread beyond the breast.</p>
+          <div class="detail__split">
+            <div class="detail__col">
+              <p class="detail__body">Screening is essential to detect breast cancer. <strong>Attending the mammography program</strong> is therefore highly important.</p>
+            </div>
+            <div class="illu-ph" role="img" aria-label="Illustration placeholder"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M4 17l5-4 4 3 3-2 4 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>illustration</span></div>
+          </div>
+          <p class="detail__body">Early detection involves more than just screening, it includes monthly breast self-exams and being aware of any abnormalities or changes.</p>
+          <p class="detail__body"><strong>Not every lump, rash, or change is cancer</strong>, but regular check-ups and being aware of your own body are powerful tools in taking an active role in your breast health.</p>
+          <p class="detail__body"><strong>Have you found something unusual?</strong> Contact your local healthcare provider and set up a meeting if you are concerned or have any questions. You can find more information and who to contact at <a class="detail__link" href="https://www.1177.se/Jonkopings-lan/sjukdomar--besvar/cancer/cancerformer/brostcancer/" target="_blank" rel="noopener">1177.se</a>.</p>
+        </div>
+      </section>
+
+      <!-- Additional screens are injected here as they are built. -->
+
+    </main>
+
+    <!-- Add-to-Home-Screen banner (platform-aware; shown only when not installed) -->
+    <div class="a2hs" id="a2hs" hidden>
+      <button class="a2hs__close" id="a2hsClose" type="button" aria-label="Dismiss">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <img class="a2hs__icon" src="icons/icon-192.png" alt="" width="46" height="46" />
+      <div class="a2hs__text">
+        <strong>Add aware to your Home Screen</strong>
+        <span id="a2hsMsg">Install for quick, full-screen access — even offline.</span>
+      </div>
+      <button class="a2hs__cta" id="a2hsCta" type="button" hidden>Install</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
